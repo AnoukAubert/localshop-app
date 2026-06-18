@@ -1,7 +1,10 @@
 function CategoryCard({ title, image }) {
   return (
     <div
-      className='relative overflow-hidden h-28 rounded-[32px] rounded-br-[70px] cursor-pointer'
+      className='relative overflow-hidden h-36 shadow-sm'
+      style={{
+        borderRadius: '60px 60px 10px 60px',
+      }}
     >
       <img
         src={image}
@@ -9,10 +12,10 @@ function CategoryCard({ title, image }) {
         className='absolute inset-0 w-full h-full object-cover'
       />
 
-      <div className='absolute inset-0 bg-black/20'></div>
+      <div className='absolute inset-0 bg-black/10' />
 
-      <div className='absolute bottom-3 left-3'>
-        <h3 className='text-white font-medium text-lg'>
+      <div className='absolute bottom-4 left-0 right-0 text-center'>
+        <h3 className='text-white font-semibold text-lg'>
           {title}
         </h3>
       </div>
