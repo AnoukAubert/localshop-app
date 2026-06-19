@@ -1,10 +1,35 @@
 # LocalShop
 
-## Próximo desarrollo
+## ToDo actualizado
 
-- Rediseñar CategoryCard
-- Crear ProductCard
-- Crear sección Productos Destacados
-- Mejorar Hero
-- Agregar imágenes propias
-- Definir sistema de temas
+# Fase Diseño
+
+# Home
+
+[ ] Refinar ProductCard (Destacados)
+
+# Categories
+
+[ ] Refinar CategoryRow
+
+# Products (siguiente pantalla)
+
+[ ] Crear Products.jsx
+[ ] Crear listado de productos
+[ ] Reutilizar ProductCard
+[ ] Definir diseño de filtros
+[ ] Definir diseño de ordenamiento
+
+# ProductDetail
+
+[ ] Imagen principal
+[ ] Descripción
+[ ] Precio
+[ ] Selector de cantidad
+[ ] Botón WhatsApp
+
+# Cart
+
+[ ] Diseño visual
+[ ] Resumen de pedido
+[ ] Botón WhatsApp
