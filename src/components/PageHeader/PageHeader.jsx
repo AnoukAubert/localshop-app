@@ -1,14 +1,14 @@
 import { FiArrowLeft, FiShoppingCart } from 'react-icons/fi';
 
-function PageHeader() {
+function PageHeader({ title }) {
   return (
-    <header className='flex items-center justify-between px-5 py-4'>
+    <header className='flex items-center justify-between mb-5'>
       <button>
         <FiArrowLeft size={24} />
       </button>
 
       <h1 className='font-semibold text-lg'>
-        Categorías
+        {title}
       </h1>
 
       <button className='relative'>

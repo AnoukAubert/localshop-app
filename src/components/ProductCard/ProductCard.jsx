@@ -1,7 +1,7 @@
 function ProductCard({ title, image, price }) {
   return (
-    <div className='min-w-[180px]'>
-      <div className='bg-white rounded-[32px] shadow-sm overflow-hidden'>
+    <div className='min-w-45'>
+      <div className='bg-white rounded-4xl shadow-sm overflow-hidden'>
         <img
           src={image}
           alt={title}

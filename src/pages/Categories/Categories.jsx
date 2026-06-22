@@ -79,7 +79,7 @@ function Categories() {
   return (
     <Layout>
       <main className='px-5 pt-5'>
-        <PageHeader />
+        <PageHeader title='Categorías' />
 
         <div className='flex flex-col gap-4'>
           {categories.map((category) => (
