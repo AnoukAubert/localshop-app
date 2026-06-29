@@ -1,58 +1,48 @@
-ToDo - Próxima sesión
-Fase 1 — Pulido visual
+ToDo actualizado
+🎨 Fase 1 — Refinamiento visual
 Home
- Revisar CategoryCard.
- Revisar FeaturedProducts.
- Intentar acercar más la forma de las cards al mockup.
- Revisar espaciados generales.
+ Ajustar padding horizontal del Header (menú y carrito).
+ Refinar CategoryCard (forma definitiva).
+ Refinar FeaturedProducts (forma definitiva).
 Categories
- Refinar CategoryRow.
- Evaluar si el contenedor izquierdo puede parecerse más al mockup.
- Revisar radios y proporciones.
+ Refinar diseño final de CategoryRow (si encontramos una mejor forma).
 Products
- Revisar posición de Filtros.
- Revisar posición de Ordenar.
- Revisar posición de Vista.
- Revisar separación entre cards.
+ Refinar diseño de botones Filtros / Ordenar / Vista.
+ Evaluar vista Lista / Grilla.
 ProductDetail
- Encontrar icono correcto para Sin TACC.
- Encontrar icono correcto para Natural.
- Revisar icono Vegano.
- Revisar espaciados finales.
- Revisar altura de imagen.
+ Buscar icono correcto para Sin TACC.
+ Buscar icono correcto para Vegano.
+ Buscar icono correcto para 100% Natural.
+ Ajustes finales de espaciados.
 Cart
- Revisar detalles finales.
- Ajustar iconografía si aparece algo mejor.
- Revisar proporciones finales.
-Fase 2 — Empezar funcionalidades
-Navegación real
+ Revisar detalles finales de iconografía.
+⚙️ Fase 2 — Funcionalidad
+Navegación
  Click en categoría → Products.
  Click en producto → ProductDetail.
  Click en carrito → Cart.
- Flecha volver funcionando.
+ Flecha volver.
 ProductDetail
- Cantidad con estado.
- Botones + y - funcionando.
+ Cantidad (+ / -) funcional.
 Cart
- Agregar producto.
- Actualizar cantidad.
- Eliminar producto.
- Recalcular subtotal.
- Recalcular total.
+ Agregar productos.
+ Modificar cantidades.
+ Eliminar productos.
+ Calcular subtotal.
+ Calcular total.
 WhatsApp
- Generar mensaje automático.
- Construir URL de WhatsApp.
- Abrir WhatsApp con pedido armado.
-Fase 3 — Datos reales
+ Generar mensaje automáticamente.
+ Abrir WhatsApp con el pedido.
+🗄️ Fase 3 — Datos
  Definir origen de datos.
  Evaluar Firebase.
- Evaluar carga manual.
- Evaluar importación desde Excel.
- Evaluar integración con sistemas de facturación.
-Fase 4 — Plataforma comercial
+ Carga manual.
+ Importación desde Excel.
+ Integración con sistemas de facturación.
+🚀 Fase 4 — Plataforma
  Temas visuales.
  Panel de administración.
  Configuración por comercio.
  Multiidioma.
- Aspectos legales.
  Manual de uso.
+ Aspectos legales.

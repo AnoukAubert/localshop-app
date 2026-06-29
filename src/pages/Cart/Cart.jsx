@@ -54,7 +54,7 @@ function Cart() {
           ))}
         </div>
 
-        <div className='bg-[#ebe5d8] rounded-3xl p-5 mt-6'>
+        <div className='bg-[#DCCFBA] rounded-3xl p-5 mt-6'>
           <div className='flex justify-between mb-3'>
             <span className='text-gray-600'>
               Subtotal

@@ -1,12 +1,12 @@
 function HeroCard() {
   return (
     <section className='mx-5 mt-6'>
-      <div className='relative overflow-hidden rounded-[32px] bg-[#e7dfd0] p-6 min-h-[220px] flex flex-col justify-end'>
-        <h2 className='text-3xl font-semibold text-[#222222] max-w-[220px]'>
+      <div className='relative overflow-hidden rounded-4xl bg-[#DCCFBA] p-6 min-h-55 flex flex-col justify-end'>
+        <h2 className='text-3xl font-semibold text-[#222222] max-w-55'>
           Encontrá todo lo que necesitás.
         </h2>
 
-        <p className='mt-2 text-sm text-gray-600 max-w-[260px]'>
+        <p className='mt-2 text-sm text-gray-600 max-w-65'>
           Comprá localmente, coordiná por WhatsApp y recibí sin complicaciones.
         </p>
 

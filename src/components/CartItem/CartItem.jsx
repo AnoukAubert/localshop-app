@@ -8,7 +8,7 @@ function CartItem({
   total
 }) {
   return (
-    <div className='flex gap-3 bg-white rounded-3xl p-3 shadow-sm'>
+    <div className='flex gap-3 bg-[#F8F5F0] rounded-3xl p-3 shadow-sm'>
       <img
         src={image}
         alt={title}

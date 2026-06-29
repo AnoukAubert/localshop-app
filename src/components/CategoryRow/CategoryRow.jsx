@@ -7,7 +7,7 @@ function CategoryRow({ title, count, image }) {
         className="absolute right-0 top-0 h-full w-[70%] object-cover"
       />
       <div
-        className="absolute inset-y-0 left-0 bg-[#f5f1e8] flex flex-col justify-center px-5"
+        className="absolute inset-y-0 left-0 bg-[#DCCFBA] flex flex-col justify-center px-5"
         style={{
           width: "62%",
           borderBottomRightRadius: "150px",

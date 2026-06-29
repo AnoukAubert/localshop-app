@@ -2,7 +2,7 @@ import { FiArrowLeft, FiShoppingCart } from 'react-icons/fi';
 
 function PageHeader({ title }) {
   return (
-    <header className='flex items-center justify-between mb-5'>
+    <header className='flex items-center justify-between mb-5 '>
       <button>
         <FiArrowLeft size={24} />
       </button>

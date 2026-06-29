@@ -2,7 +2,7 @@ import { FiMenu, FiShoppingCart } from 'react-icons/fi';
 
 function Header() {
   return (
-    <header className='flex items-center justify-between p-5'>
+    <header className='flex items-center justify-between border-b border-[#D8CFBE] px-4'>
       <button>
         <FiMenu size={24} />
       </button>

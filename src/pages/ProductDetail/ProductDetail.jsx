@@ -16,7 +16,7 @@ function ProductDetail() {
   return (
     <Layout>
       <main className='overflow-x-hidden'>
-        <header className='flex items-center justify-between px-5 pt-4 pb-4'>
+        <header className='flex items-center justify-between px-5 pt-4 border-b border-[#D8CFBE] pb-4'>
           <button>
             <FiArrowLeft size={24} />
           </button>
@@ -33,7 +33,7 @@ function ProductDetail() {
         <img
           src='https://images.unsplash.com/photo-1508747703725-719777637510?auto=format&fit=crop&w=1200&q=80'
           alt='Nueces Mariposa'
-          className='w-full h-72 object-cover'
+          className='w-full h-56 object-cover'
         />
 
         <div className='px-5 pt-5'>
@@ -63,8 +63,8 @@ function ProductDetail() {
             </p>
           </section>
 
-          <div className='mt-5 bg-[#ebe5d8] rounded-full py-3 px-4'>
-            <div className='flex items-center justify-center gap-5 text-sm text-[#6f7d5b]'>
+          <div className='mt-5 bg-[#DCCFBA] rounded-full py-3 px-4'>
+            <div className='flex items-center justify-center gap-5 text-sm text-[#222222]'>
               <div className='flex items-center gap-1'>
                 <GiWheat size={15} />
                 <span>Sin TACC</span>
@@ -77,7 +77,7 @@ function ProductDetail() {
 
               <div className='flex items-center gap-1'>
                 <GiOrange size={15} />
-                <span>Natural</span>
+                <span>100% Natural</span>
               </div>
             </div>
           </div>
@@ -89,7 +89,7 @@ function ProductDetail() {
               Cantidad
             </h2>
 
-            <div className='w-44 h-12 bg-white border border-gray-200 rounded-xl shadow-sm flex items-center'>
+            <div className='w-44 h-12 bg-[#F8F5F0] border border-gray-200 rounded-xl shadow-sm flex items-center'>
               <button className='w-14 h-full flex items-center justify-center text-lg text-gray-600'>
                 −
               </button>
