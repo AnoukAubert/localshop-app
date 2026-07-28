@@ -15,6 +15,7 @@ function AppRouter() {
         <Route path='/products' element={<Products />} />
         <Route path='/product/:id' element={<ProductDetail />} />
         <Route path='/cart' element={<Cart />} />
+
       </Routes>
     </BrowserRouter>
   );
